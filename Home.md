@@ -1,11 +1,15 @@
-Welcome to the patrones wiki!
+##Bienvenido al wiki de los patrones GOF
 
 ![](http://k46.kn3.net/868BD6A52.jpg)
 
 
-**1. When to use Strategy Design Pattern in Java?**
+**1. ¿Cuando se debe usar el patron de diseño *Strategy* en Java?**
 
-Strategy pattern in quite useful for implementing set of related algorithms e.g. compression algorithms, filtering strategies etc. Strategy design pattern allows you to create Context classes, which uses Strategy implementation classes for applying business rules. This pattern follow open closed design principle and quite useful in Java. One example of Strategy pattern from JDK itself is a Collections.sort() method and Comparator interface, which is a strategy interface and defines strategy for comparing objects. Because of this pattern, we don't need to modify sort() method (closed for modification) to compare any object, at same time we can implement Comparator interface to define new comparing strategy (open for extension).
+El patrón *Strategy* en muy útil para la implementación de un conjunto de algoritmos relacionados, por ejemplo: algoritmos de ordenamiento (QuickSorf, MergeSort, Burbuja), algoritmos de compresión, estrategia de filtrado, etc... 
+
+El patrón de diseño estrategia te permite crear clases de contexto que a su vez utilizan clases de implementación de la Estrategia para la aplicación de reglas de negocio de una forma desacoplada ya que este patrón sigue el principio de diseño [abierto/cerrado](https://en.wikipedia.org/wiki/Open/closed_principle), resultando ser muy útil en Java. 
+
+Un ejemplo de patrón de estrategia dentro del JDK es el método [Collections.sort()](https://docs.oracle.com/javase/6/docs/api/java/util/Collections.html#sort(java.util.List)) y la interfaz [Comparator](https://docs.oracle.com/javase/6/docs/api/index.html?java/util/Collections.html) que es una interfaz de estrategia y define la estrategia para la comparación de objetos. Debido a este patrón, no necesitamos modificar método sort() (**cerrado para la modificación**) para comparar cualquier objeto, al mismo tiempo, podemos implementar la interfaz Comparador de definir la nueva estrategia comparar (**abierto para la extensión**).
 
 **2. What is Observer design pattern in Java? When do you use Observer pattern in Java?**
 
