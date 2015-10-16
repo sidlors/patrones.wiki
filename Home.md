@@ -11,9 +11,13 @@ El patrón de diseño estrategia te permite crear clases de contexto que a su ve
 
 Un ejemplo de patrón de estrategia dentro del JDK es el método [Collections.sort()](https://docs.oracle.com/javase/6/docs/api/java/util/Collections.html#sort(java.util.List)) y la interfaz [Comparator](https://docs.oracle.com/javase/6/docs/api/index.html?java/util/Collections.html) que es una interfaz de estrategia y define la estrategia para la comparación de objetos. Debido a este patrón, no necesitamos modificar método sort() (**cerrado para la modificación**) para comparar cualquier objeto, al mismo tiempo, podemos implementar la interfaz Comparador de definir la nueva estrategia comparar (**abierto para la extensión**).
 
-**2. What is Observer design pattern in Java? When do you use Observer pattern in Java?**
+2. ¿Cuál es el patrón de diseño de Observadores en Java? ¿Cuándo se utiliza el patrón Observador en Java?
 
-This is one of the most common Java design pattern interview question. Observer pattern is based upon notification, there are two kinds of object Subject and Observer. Whenever there is change on subject's state observer will receive notification. See What is Observer design pattern in Java with real life example for more details.
+El Patrón Observer está basado en la notificación, hay dos tipos de objetos **Subject** y **Observer**. Cada vez que hay un cambio en el observador de estado del sujeto recibirá notificación. Ver ***¿Qué es el patrón de diseño de Observadores en Java con el ejemplo de la vida real para más detalles.***
+
+3. Diferencia entre Patron **Estrategia** y el patron **Estado** en Java?
+
+Si nos fijamos en el diagrama de clases UML para ambos patrones se ven exactamente iguales, pero la intención es totalmente diferente. El patrón de diseño Estado se utiliza para definir y sarna estado de objeto, mientras que el patrón de estrategia se utiliza para definir un conjunto de algoritmo intercambiables y el cliente es quien elege uno de ellos. Así patrón de estrategia es un patrón cliente conducido con objeto puede gestionar no declarar en sí.
 
 **3. Difference between Strategy and State design Pattern in Java?**
 
