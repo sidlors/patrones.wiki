@@ -13,7 +13,7 @@ Un ejemplo de patrón de estrategia dentro del JDK es el método [Collections.so
 
 2. ¿Cuál es el patrón de diseño de Observadores en Java? ¿Cuándo se utiliza el patrón Observador en Java?
 
-El Patrón Observer está basado en la notificación, hay dos tipos de objetos **Subject** y **Observer**. Cada vez que hay un cambio en el observador de estado del sujeto recibirá notificación. Ver ***¿Qué es el patrón de diseño de Observadores en Java con el ejemplo de la vida real para más detalles.***
+El Patrón Observer está basado en la notificación, hay dos tipos de objetos **Subject** y **Observer**. Cada vez que hay un cambio en el observador de estado del sujeto recibirá notificación.
 
 3. Diferencia entre Patron **Estrategia** y el patron **Estado** en Java?
 
