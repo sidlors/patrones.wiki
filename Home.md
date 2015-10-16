@@ -3,7 +3,7 @@
 ![](http://k46.kn3.net/868BD6A52.jpg)
 
 
-**1. ¿Cuando se debe usar el patron de diseño *Strategy* en Java?**
+1. ¿Cuando se debe usar el patron de diseño Strategy en Java?
 
 El patrón *Strategy* en muy útil para la implementación de un conjunto de algoritmos relacionados, por ejemplo: algoritmos de ordenamiento (QuickSorf, MergeSort, Burbuja), algoritmos de compresión, estrategia de filtrado, etc... 
 
@@ -17,15 +17,12 @@ El Patrón Observer está basado en la notificación, hay dos tipos de objetos *
 
 3. Diferencia entre Patron **Estrategia** y el patron **Estado** en Java?
 
-Si nos fijamos en el diagrama de clases UML para ambos patrones se ven exactamente iguales, pero la intención es totalmente diferente. El patrón de diseño Estado se utiliza para definir y sarna estado de objeto, mientras que el patrón de estrategia se utiliza para definir un conjunto de algoritmo intercambiables y el cliente es quien elege uno de ellos. Así patrón de estrategia es un patrón cliente conducido con objeto puede gestionar no declarar en sí.
+Si nos fijamos en el diagrama de clases UML para ambos patrones se ven exactamente iguales, pero hay una diferencia que los hace totalmente diferentes. El patrón de diseño Estado se utiliza para definir y ordenar estados de objeto, mientras que el patrón de estrategia se utiliza para definir un conjunto de algoritmo intercambiables siendo el cliente quien elige uno de ellos. Así el patrón estrategia es un patrón que eñ cliente conduce, mientras que  objeto puede gestionar el estado por sí mismo.
 
-**3. Difference between Strategy and State design Pattern in Java?**
 
-This is an interesting Java design pattern interview questions as both Strategy and State pattern has same structure. If you look at UML class diagram for both pattern they look exactly same, but there intent is totally different. State design pattern is used to define and mange state of object, while Strategy pattern is used to define a set of interchangeable algorithm and let's client to choose one of them. So Strategy pattern is a client driven pattern while Object can manage there state itself.
+4.¿Cuál es Patron Decorator en Java? ¿Puedes dar un ejemplo de patrón Decorador? **
 
-**4. What is decorator pattern in Java? Can you give an example of Decorator pattern?**
-
-Decorator pattern is another popular java design pattern question which is common because of its heavy usage in java.io package. BufferedReader and BufferedWriter are good example of decorator pattern in Java. See How to use Decorator pattern in Java fore more details.
+Decorator es otro patrón de diseño es común debido a su uso intensivo en el paquete java.io. BufferedReader y BufferedWriter que son buenos ejemplos de Decorator en Java. 
 
 **5. When to use Composite design Pattern in Java? Have you used previously in your project?**
 
