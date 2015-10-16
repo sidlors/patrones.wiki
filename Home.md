@@ -1,3 +1,3 @@
 Welcome to the patrones wiki!
 
-![](http://postimg.org/image/v5e0ykc7x/)
+![](http://s22.postimg.org/c0arosxjz/patterns1.jpg)
