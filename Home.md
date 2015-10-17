@@ -3,7 +3,7 @@
 ![](http://k46.kn3.net/868BD6A52.jpg)
 
 
-1. ¿Cuando se debe usar el patron de diseño Strategy en Java?
+###1. ¿Cuando se debe usar el patron de diseño Strategy en Java?
 
 El patrón *Strategy* en muy útil para la implementación de un conjunto de algoritmos relacionados, por ejemplo: algoritmos de ordenamiento (QuickSorf, MergeSort, Burbuja), algoritmos de compresión, estrategia de filtrado, etc... 
 
@@ -11,24 +11,24 @@ El patrón de diseño estrategia te permite crear clases de contexto que a su ve
 
 Un ejemplo de patrón de estrategia dentro del JDK es el método [Collections.sort()](https://docs.oracle.com/javase/6/docs/api/java/util/Collections.html#sort(java.util.List)) y la interfaz [Comparator](https://docs.oracle.com/javase/6/docs/api/index.html?java/util/Collections.html) que es una interfaz de estrategia y define la estrategia para la comparación de objetos. Debido a este patrón, no necesitamos modificar método sort() (**cerrado para la modificación**) para comparar cualquier objeto, al mismo tiempo, podemos implementar la interfaz Comparador de definir la nueva estrategia comparar (**abierto para la extensión**).
 
-2. ¿Cuál es el patrón de diseño de Observadores en Java? ¿Cuándo se utiliza el patrón Observador en Java?
+###2. ¿Cuál es el patrón de diseño de Observadores en Java? ¿Cuándo se utiliza el patrón Observador en Java?
 
 El Patrón Observer está basado en la notificación, hay dos tipos de objetos **Subject** y **Observer**. Cada vez que hay un cambio en el observador de estado del sujeto recibirá notificación.
 
-3. Diferencia entre Patron **Estrategia** y el patron **Estado** en Java?
+###3. Diferencia entre Patron **Estrategia** y el patron **Estado** en Java?
 
 Si nos fijamos en el diagrama de clases UML para ambos patrones se ven exactamente iguales, pero hay una diferencia que los hace totalmente diferentes. El patrón de diseño Estado se utiliza para definir y ordenar estados de objeto, mientras que el patrón de estrategia se utiliza para definir un conjunto de algoritmo intercambiables siendo el cliente quien elige uno de ellos. Así el patrón estrategia es un patrón que eñ cliente conduce, mientras que  objeto puede gestionar el estado por sí mismo.
 
 
-4.¿Cuál es Patron Decorator en Java? ¿Puedes dar un ejemplo de patrón Decorador? **
+###4.¿Cuál es Patron Decorator en Java? ¿Puedes dar un ejemplo de patrón Decorador?
 
 Decorator es otro patrón de diseño es común debido a su uso intensivo en el paquete java.io. BufferedReader y BufferedWriter que son buenos ejemplos de Decorator en Java. 
 
-**5. When to use Composite design Pattern in Java? Have you used previously in your project?**
+###5. When to use Composite design Pattern in Java? Have you used previously in your project?
 
 This design pattern question is asked on Java interview not just to check familiarity with Composite pattern but also, whether candidate has real life experience or not. Composite pattern is also a core Java design pattern, which allows you to treat both whole and part object to treat in similar way. Client code, which deals with Composite or individual object doesn't differentiate on them, it is possible because Composite class also implement same interface as there individual part. One of the good example of Composite pattern from JDK is JPanel class, which is both Component and Container.  When paint() method is called on JPanel, it internally called paint() method of individual components and let them draw themselves. On second part of this design pattern interview question, be truthful, if you have used then say yes, otherwise say that you are familiar with concept and used it by your own. By the way always remember, giving an example from your project creates better impression.
 
-**6. What is Singleton pattern in Java? **
+##6. What is Singleton pattern in Java?
 
 Singleton pattern in Java is a pattern which allows only one instance of Singleton class available in whole application. java.lang.Runtime is good example of Singleton pattern in Java. There are lot's of follow up questions on Singleton pattern see 10 Java singleton interview question answers for those followups 
 
