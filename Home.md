@@ -24,9 +24,14 @@ Si nos fijamos en el diagrama de clases UML para ambos patrones se ven exactamen
 
 Decorator es otro patrón de diseño es común debido a su uso intensivo en el paquete java.io. BufferedReader y BufferedWriter que son buenos ejemplos de Decorator en Java. 
 
+
+###Cuándo utilizar patrón de diseño Composite en Java?
+
+Patrón Composite es también un patrón de diseño de Java central, lo que le permite tratar el todo y sus partes del objeto en forma similar. El código de cliente, que se ocupa de objeto compuesto o individuo no distingue en ellos, es posible porque la clase Composite también implementar misma interfaz, ya que parte individual. Uno de los ejemplo de patrón Composite de JDK es la clase JPanel, que es a la vez de componentes y de contenedores. Cuando se llama al método paint () en JPanel, se llama internamente método paint () de los componentes individuales y dejar que dibujen a sí mismos. En segunda parte de esta entrevista pregunta patrón de diseño, ser veraz, si ha utilizado luego decir que sí, si no dices que está familiarizado con el concepto y la utilizó por su cuenta. Por cierto recordar siempre, dando un ejemplo de su proyecto crea mejor impresión.
+
 ###5. When to use Composite design Pattern in Java? Have you used previously in your project?
 
-This design pattern question is asked on Java interview not just to check familiarity with Composite pattern but also, whether candidate has real life experience or not. Composite pattern is also a core Java design pattern, which allows you to treat both whole and part object to treat in similar way. Client code, which deals with Composite or individual object doesn't differentiate on them, it is possible because Composite class also implement same interface as there individual part. One of the good example of Composite pattern from JDK is JPanel class, which is both Component and Container.  When paint() method is called on JPanel, it internally called paint() method of individual components and let them draw themselves. On second part of this design pattern interview question, be truthful, if you have used then say yes, otherwise say that you are familiar with concept and used it by your own. By the way always remember, giving an example from your project creates better impression.
+Composite pattern is also a core Java design pattern, which allows you to treat both whole and part object to treat in similar way. Client code, which deals with Composite or individual object doesn't differentiate on them, it is possible because Composite class also implement same interface as there individual part. One of the good example of Composite pattern from JDK is JPanel class, which is both Component and Container.  When paint() method is called on JPanel, it internally called paint() method of individual components and let them draw themselves. On second part of this design pattern interview question, be truthful, if you have used then say yes, otherwise say that you are familiar with concept and used it by your own. By the way always remember, giving an example from your project creates better impression.
 
 ##6. What is Singleton pattern in Java?
 
